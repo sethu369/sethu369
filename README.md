@@ -237,16 +237,13 @@ My projects reflect my approach to learning: identify a problem, explore possibl
 ---
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sethu369&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sethu369&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages"/>
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sethu369&show_icons=true&theme=transparent&hide_border=true)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sethu369&theme=transparent&hide_border=true" alt="GitHub Contribution Streak"/>
-</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sethu369&layout=compact&theme=transparent&hide_border=true)
 
----
+![GitHub Streak](https://streak-stats.demolab.com?user=sethu369&theme=transparent&hide_border=true)
+
+------
 
 ## 🌐 Connect With Me
 
