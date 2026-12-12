@@ -237,9 +237,14 @@ My projects reflect my approach to learning: identify a problem, explore possibl
 ---
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sethu369&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sethu369\&show_icons=true\&theme=transparent\&hide_border=true\&include_all_commits=true)" height="165" alt="Sethu's GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sethu369&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sethu369\&layout=compact\&theme=transparent\&hide_border=true)" height="165" alt="Most Used Languages"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sethu369&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" height="165" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sethu369&layout=compact&theme=transparent&hide_border=true" height="165" alt="Top Languages"/>
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sethu369&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=sethu369\&theme=transparent\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=sethu369&theme=transparent&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
 
@@ -247,10 +252,23 @@ My projects reflect my approach to learning: identify a problem, explore possibl
 
 I'm interested in thoughtful ideas, unusual projects, and conversations that begin with *"this might be a weird idea, but..."*
 
-\<p align="center">   \<a href="[https://github.com/sethu369](https://github.com/sethu369)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.instagram.com/sethu.thangella](https://www.instagram.com/sethu.thangella)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>   \</a>   \<a href="mailto\:sethuthangella2006\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://wa.me/917993588220](https://wa.me/917993588220)">     \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp"/>   \</a> \</p>
+<p align="center">
+  <a href="https://www.instagram.com/sethu.thangella">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="mailto:sethuthangella2006@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://wa.me/917993588220">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+  </a>
+</p>
 
-\<p align="center">   \<b>Thanks for visiting my profile!\</b>\<br/>   \<i>Building, learning, experimenting, and improving one project at a time.\</i> \</p>
+<p align="center">
+  <b>Thanks for visiting my profile!</b><br/>
+  <i>"Hasta la vista, viewer,"</i>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=sethu369&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=sethu369\&style=flat-square\&color=blue)" alt="Profile Views"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sethu369&style=flat-square&color=blue" alt="Profile Views"/>
+</p>
