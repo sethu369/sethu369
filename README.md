@@ -1,4 +1,4 @@
-# Hi, I'm T. Sethuvardhan (Sethu) 👋
+# Hola, I'm Sethu
 
 ### Designer • Developer • Professional Overthinker
 
@@ -8,38 +8,39 @@ I'm a developer who likes working with code, interfaces, and ideas that start wi
 
 I care about making things simple, useful, accessible, and good enough that someone might actually want to use them twice.
 
-- 🔭 **Currently working on:** Web development projects and creative experiments.
-- 🌱 **Exploring:** Better interfaces, development techniques, and practical software solutions.
-- 🎨 **Interests:** UI/UX design, web development, motion, and creative problem-solving.
-- 💡 **Approach:** Learning by building and improving through experimentation.
-- 🤝 **Open to:** Interesting projects, collaborations, and conversations about technology.
-
 ---
 
 ## 🛠️ Skills & Technologies
 
-### Programming & Web Development
+### 💻 Programming Languages & Web Development
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-\
+### 🎨 Design & Creative Skills
 
+![UI Design](https://img.shields.io/badge/UI%20Design-FF6F61?style=for-the-badge)
+![Web Design](https://img.shields.io/badge/Web%20Design-6C63FF?style=for-the-badge)
+![Responsive Design](https://img.shields.io/badge/Responsive%20Design-00897B?style=for-the-badge)
+![Motion Design](https://img.shields.io/badge/Motion%20Design-8A2BE2?style=for-the-badge)
 
-### Design & Creative Skills
+### ⚙️ Backend, Database & Cloud
 
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Local Storage](https://img.shields.io/badge/Local%20Storage-4285F4?style=for-the-badge)
 
-\
+### 🔧 Tools, Automation & Platforms
 
-
-### Tools & Platforms
-
-
-
-
-\
-
-
----
-
+![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ## 🚀 Featured Projects
 
 Here are some of the projects I've designed and developed.
@@ -197,20 +198,6 @@ BINDU ELEVATORS is a professional website created for an elevator services compa
 
 ---
 
-## 🎨 Beyond Coding
-
-I also enjoy working across different creative disciplines.
-
-| Area        | Interest                                 |
-| ----------- | ---------------------------------------- |
-| Design      | Visual design and UI/UX                  |
-| Development | Building functional web applications     |
-| Motion      | Motion and interactive experiences       |
-| Writing     | Communicating ideas and documenting work |
-
-I like experimenting, exploring different approaches, and refining ideas until they become something useful.
-
----
 
 ## 💼 Experience
 
