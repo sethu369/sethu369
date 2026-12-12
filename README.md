@@ -49,11 +49,19 @@ Here are some of the projects I've designed and developed.
 
 **For Students, By Students.**
 
-\
 
+<p align="left">
+  <a href="https://pixels111.github.io/bcahub/">
+    <img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
+  </a>
+  <a href="https://github.com/pixels111">
+    <img src="https://img.shields.io/badge/⌘_View_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Repository"/>
+  </a>
+</p>
 
-**Year:** 2024
+**Year:** 2024  
 **Role:** Developer
+
 
 BCAHub is a free educational platform built for BCA students. It brings semester-wise study materials and useful academic resources together in one organized place instead of making students search across multiple websites and scattered Google Drive links.
 
@@ -85,10 +93,16 @@ BCAHub is a free educational platform built for BCA students. It brings semester
 
 **A little square with a lot of math.**
 
-\
+<p align="left">
+  <a href="https://rammagicsquare.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
+  </a>
+  <a href="https://github.com/sethu369/rammagicsquare">
+    <img src="https://img.shields.io/badge/⌘_View_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Repository"/>
+  </a>
+</p>
 
-
-**Year:** 2024
+**Year:** 2024  
 **Role:** Developer
 
 Inspired by Srinivasa Ramanujan, this project explores his famous 4×4 magic square. A magic square is a numerical grid where every row, column, and both main diagonals have the same sum.
@@ -121,10 +135,16 @@ The project transforms this mathematical concept and the story behind Ramanujan'
 
 **Know your attendance before it becomes a problem.**
 
-\
+<p align="left">
+  <a href="https://sacsite.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
+  </a>
+  <a href="https://github.com/sethu369/sac">
+    <img src="https://img.shields.io/badge/⌘_View_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Repository"/>
+  </a>
+</p>
 
-
-**Year:** 2025
+**Year:** 2024  
 **Role:** Developer
 
 Attendance Tracker is a browser-based application designed to help college students monitor their attendance accurately.
@@ -166,11 +186,20 @@ It provides an interactive calendar for working days, holidays, and attendance s
 
 **A professional online presence for an elevator services company.**
 
-\
+<p align="left">
+  <a href="https://binduelevators.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
+  </a>
+  <a href="https://github.com/sethu369/binduelevators">
+    <img src="https://img.shields.io/badge/⌘_View_GitHub_Repo-PRIVATE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Repository"/>
+  </a>
+</p>
 
+<sub>🔒 The source code repository is private and is not publicly accessible.</sub>
 
-**Year:** 2025
+**Year:** 2025  
 **Role:** Web Developer
+
 
 BINDU ELEVATORS is a professional website created for an elevator services company. It presents the company, its services, and business information through a clean and accessible web interface.
 
@@ -206,17 +235,11 @@ Currently focused on independent projects, practical development, and building h
 My projects reflect my approach to learning: identify a problem, explore possible solutions, build something functional, and improve it.
 
 ---
-
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=sethu369&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sethu369\&show_icons=true\&theme=transparent\&hide_border=true\&include_all_commits=true)" height="165" alt="Sethu's GitHub Stats"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sethu369&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sethu369\&layout=compact\&theme=transparent\&hide_border=true)" height="165" alt="Most Used Languages"/>
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sethu369&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sethu369\&show_icons=true\&theme=transparent\&hide_border=true\&include_all_commits=true)" height="165" alt="Sethu's GitHub Stats"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sethu369&layout=compact&theme=transparent&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sethu369\&layout=compact\&theme=transparent\&hide_border=true)" height="165" alt="Most Used Languages"/> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=sethu369&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=sethu369\&theme=transparent\&hide_border=true)" alt="GitHub Contribution Streak"/>
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sethu369&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=sethu369\&theme=transparent\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
 
 ---
 
@@ -224,14 +247,10 @@ My projects reflect my approach to learning: identify a problem, explore possibl
 
 I'm interested in thoughtful ideas, unusual projects, and conversations that begin with *"this might be a weird idea, but..."*
 
-\<p align="left">   \<a href="[https://github.com/sethu369](https://github.com/sethu369)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.instagram.com/sethu.thangella](https://www.instagram.com/sethu.thangella)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>   \</a>   \<a href="mailto\:sethuthangella2006\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://wa.me/917993588220](https://wa.me/917993588220)">     \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp"/>   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/sethu369](https://github.com/sethu369)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.instagram.com/sethu.thangella](https://www.instagram.com/sethu.thangella)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>   \</a>   \<a href="mailto\:sethuthangella2006\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>   \</a>   \<a href="[https://wa.me/917993588220](https://wa.me/917993588220)">     \<img src="[https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge\&logo=whatsapp\&logoColor=white)" alt="WhatsApp"/>   \</a> \</p>
 
-- **Email:** [sethuthangella2006@gmail.com](mailto\:sethuthangella2006@gmail.com)
-- **GitHub:** [github.com/sethu369](https://github.com/sethu369)
-- **Instagram:** [@sethu.thangella](https://www.instagram.com/sethu.thangella)
+\<p align="center">   \<b>Thanks for visiting my profile!\</b>\<br/>   \<i>Building, learning, experimenting, and improving one project at a time.\</i> \</p>
 
----
-
-\<p align="center">   \<b>Thanks for visiting my profile!\</b>   \<br/>   \<i>Building, learning, experimenting, and improving one project at a time.\</i> \</p>
-
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=sethu369&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=sethu369\&style=flat-square\&color=blue)" alt="Profile Views"/> \</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=sethu369&style=flat-square&color=blue](https://komarev.com/ghpvc/?username=sethu369\&style=flat-square\&color=blue)" alt="Profile Views"/>
+\</p>
