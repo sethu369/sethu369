@@ -9,38 +9,13 @@ I'm a developer who likes working with code, interfaces, and ideas that start wi
 I care about making things simple, useful, accessible, and good enough that someone might actually want to use them twice.
 
 ---
+## 🧰 Technologies & Tools I Work With
 
-## 🛠️ Skills & Technologies
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![UI Design](https://img.shields.io/badge/UI%20Design-FF6F61?style=for-the-badge) ![Responsive Design](https://img.shields.io/badge/Responsive%20Design-00897B?style=for-the-badge)  ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white) ![Local Storage](https://img.shields.io/badge/Local%20Storage-4285F4?style=for-the-badge) ![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-### 💻 Programming Languages & Web Development
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### 🎨 Design & Creative Skills
 
-![UI Design](https://img.shields.io/badge/UI%20Design-FF6F61?style=for-the-badge)
-![Web Design](https://img.shields.io/badge/Web%20Design-6C63FF?style=for-the-badge)
-![Responsive Design](https://img.shields.io/badge/Responsive%20Design-00897B?style=for-the-badge)
-![Motion Design](https://img.shields.io/badge/Motion%20Design-8A2BE2?style=for-the-badge)
-
-### ⚙️ Backend, Database & Cloud
-
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Local Storage](https://img.shields.io/badge/Local%20Storage-4285F4?style=for-the-badge)
-
-### 🔧 Tools, Automation & Platforms
-
-![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ## 🚀 Featured Projects
 
 Here are some of the projects I've designed and developed.
@@ -117,7 +92,7 @@ It provides an interactive calendar for working days, holidays, and attendance s
 
 <sub>🔒 The source code repository is private and is not publicly accessible.</sub>
 
-**Year:** 2025  
+**Year:** 2075  
 **Role:** Web Developer
 
 
@@ -147,7 +122,7 @@ I'm interested in thoughtful ideas, unusual projects, and conversations that beg
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://wa.me/917993588220">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+    <img src="https://img.shields.io/badge/WhatsApp-75D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a>
 </p>
 
@@ -159,3 +134,49 @@ I'm interested in thoughtful ideas, unusual projects, and conversations that beg
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sethu369&style=flat-square&color=blue" alt="Profile Views"/>
 </p>
+
+
+
+
+## 🧰 Technologies & Tools I Work With
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" width="75"/>
+  <img src="https://skillicons.dev/icons?i=java" width="75"/>
+  <img src="https://skillicons.dev/icons?i=js" width="75"/> 
+  <img src="https://skillicons.dev/icons?i=html" width="75"/> 
+  <img src="https://skillicons.dev/icons?i=css" width="75"/> 
+  <img src="https://skillicons.dev/icons?i=supabase" width="75"/> 
+  <img src="https://cdn.simpleicons.org/googlesheets/34A853" width="75"/> 
+  <img src="https://skillicons.dev/icons?i=git" width="75"/>
+  <img src="https://skillicons.dev/icons?i=github" width="75"/> 
+  <img src="https://skillicons.dev/icons?i=vercel" width="75"/> 
+  <img src="https://skillicons.dev/icons?i=vscode" width="75"/>
+</p>
+
+
+
+<div align="center">
+
+## 🧰 Technologies & Tools I Work With
+
+<table>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python" width="60"/><br/><sub>Python</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=java" width="60"/><br/><sub>Java</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=js" width="60"/><br/><sub>JavaScript</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html" width="60"/><br/><sub>HTML5</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=css" width="60"/><br/><sub>CSS3</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=supabase" width="60"/><br/><sub>Supabase</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="60"/><br/><sub>Google Sheets</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git" width="60"/><br/><sub>Git</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=github" width="60"/><br/><sub>GitHub</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vercel" width="60"/><br/><sub>Vercel</sub></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=vscode" width="60"/><br/><sub>VS Code</sub></td>
+    <td align="center"></td>
+  </tr>
+</table>
+
+</div>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="260" viewBox="0 0 840 260">
+  <defs>
+    <style>
+      .card { fill: #242938; stroke: #3b4252; stroke-width: 1.5; }
+      .label { font: 600 13px system-ui, -apple-system, Segoe UI, sans-serif; fill: #e5e9f0; text-anchor: middle; }
+    </style>
+  </defs>
+
+  
+  
+  <g transform="translate(20,20)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">Python</text>
+  </g>
+
+  
+  <g transform="translate(156,20)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">Java</text>
+  </g>
+
+  
+  <g transform="translate(292,20)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">JavaScript</text>
+  </g>
+
+  
+  <g transform="translate(428,20)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">HTML5</text>
+  </g>
+
+  
+  <g transform="translate(564,20)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">CSS3</text>
+  </g>
+
+  
+  <g transform="translate(700,20)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">Supabase</text>
+  </g>
+
+  
+  
+  <g transform="translate(88,136)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">Sheets</text>
+  </g>
+
+  
+  <g transform="translate(224,136)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">Git</text>
+  </g>
+
+  
+  <g transform="translate(360,136)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">GitHub</text>
+  </g>
+
+  
+  <g transform="translate(496,136)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">Vercel</text>
+  </g>
+
+  
+  <g transform="translate(632,136)">
+    <rect width="120" height="100" rx="18" class="card" />
+    
+    <text x="60" y="84" class="label">VS Code</text>
+  </g>
+</svg>
