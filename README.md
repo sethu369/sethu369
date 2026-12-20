@@ -14,25 +14,20 @@ I care about making things simple, useful, accessible, and good enough that some
 
 ## 🧰 Technologies & Tools I Work With
 
-<table style="border-collapse:collapse;border:none;"  align="center">
-  <tr style="border:none;">
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=python" width="60"/><br/><sub>Python</sub></td>
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=java" width="60"/><br/><sub>Java</sub></td>
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=js" width="60"/><br/><sub>JavaScript</sub></td>
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=html" width="60"/><br/><sub>HTML5</sub></td>
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=css" width="60"/><br/><sub>CSS3</sub></td>
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=supabase" width="60"/><br/><sub>Supabase</sub></td>
-  </tr>
-  <tr style="border:none;">    
-    <td style="border:none;" align="center"><img src="https://cdn.simpleicons.org/actix/FFFFFF" width="60"/><br/><sub>Local Storage</sub></td>
-    <td style="border:none;" align="center"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="60"/><br/><sub>Google Sheets</sub></td>
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=git" width="60"/><br/><sub>Git</sub></td>
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=github" width="60"/><br/><sub>GitHub</sub></td>
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=vercel" width="60"/><br/><sub>Vercel</sub></td>
-    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=vscode" width="60"/><br/><sub>VS Code</sub></td>
-    <td style="border:none;" align="center"></td>  
-  </tr>
-</table>
+<div align="center">
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=python" width="60"/><br/><sub>Python</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=java" width="60"/><br/><sub>Java</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=js" width="60"/><br/><sub>JavaScript</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=html" width="60"/><br/><sub>HTML5</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=css" width="60"/><br/><sub>CSS3</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=supabase" width="60"/><br/><sub>Supabase</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://cdn.simpleicons.org/actix/FFFFFF" width="60"/><br/><sub>Local Storage</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="60"/><br/><sub>Google Sheets</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=git" width="60"/><br/><sub>Git</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=github" width="60"/><br/><sub>GitHub</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=vercel" width="60"/><br/><sub>Vercel</sub></span>
+  <span style="display:inline-block;width:110px;"><img src="https://skillicons.dev/icons?i=vscode" width="60"/><br/><sub>VS Code</sub></span>
+</div>
 
 </div>
 
