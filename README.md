@@ -52,7 +52,7 @@ Here are some of the projects I've designed and developed.
 
 <p align="left">
   <a href="https://pixels111.github.io/bcahub/">
-    <img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
+    <img src="https://img.shields.io/badge/VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
   </a>
   <a href="https://github.com/pixels111">
     <img src="https://img.shields.io/badge/⌘_View_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Repository"/>
@@ -65,28 +65,6 @@ Here are some of the projects I've designed and developed.
 
 BCAHub is a free educational platform built for BCA students. It brings semester-wise study materials and useful academic resources together in one organized place instead of making students search across multiple websites and scattered Google Drive links.
 
-**Key Features**
-
-- Organized semester-wise academic resources.
-- Student-focused navigation and interface.
-- Responsive web layout.
-- Access to study materials without mandatory registration.
-- Lightweight experience without unnecessary distractions.
-
-**Technology Stack**
-
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
-
-**Technical Contributions**
-
-- Designed and developed the complete platform.
-- Created the semester-wise resource structure.
-- Implemented navigation and responsive layouts.
-- Focused on accessibility and ease of use.
-
 ---
 
 ### 2. Ram Magic Square — Mathematics Meets the Web
@@ -95,10 +73,7 @@ BCAHub is a free educational platform built for BCA students. It brings semester
 
 <p align="left">
   <a href="https://rammagicsquare.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
-  </a>
-  <a href="https://github.com/sethu369/rammagicsquare">
-    <img src="https://img.shields.io/badge/⌘_View_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Repository"/>
+    <img src="https://img.shields.io/badge/VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
   </a>
 </p>
 
@@ -109,26 +84,6 @@ Inspired by Srinivasa Ramanujan, this project explores his famous 4×4 magic squ
 
 The project transforms this mathematical concept and the story behind Ramanujan's famous birthday square into an interactive browser-based experience.
 
-**Key Features**
-
-- Interactive representation of Ramanujan's 4×4 magic square.
-- Visual exploration of mathematical patterns.
-- Simple and accessible interface.
-- Educational presentation of a mathematical concept.
-
-**Technology Stack**
-
-- HTML
-- CSS
-- JavaScript
-- Vercel
-
-**Technical Contributions**
-
-- Developed the interactive web interface.
-- Translated the mathematical concept into a visual experience.
-- Focused on making the underlying idea easier to explore and understand.
-
 ---
 
 ### 3. Attendance Tracker — Student Attendance Management
@@ -137,10 +92,7 @@ The project transforms this mathematical concept and the story behind Ramanujan'
 
 <p align="left">
   <a href="https://sacsite.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
-  </a>
-  <a href="https://github.com/sethu369/sac">
-    <img src="https://img.shields.io/badge/⌘_View_GitHub_Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Repository"/>
+    <img src="https://img.shields.io/badge/VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
   </a>
 </p>
 
@@ -151,35 +103,6 @@ Attendance Tracker is a browser-based application designed to help college stude
 
 It provides an interactive calendar for working days, holidays, and attendance status across multiple semesters, along with automatic attendance calculations and penalty adjustments.
 
-**Key Features**
-
-- Eight-semester attendance tracking system.
-- Interactive attendance calendar.
-- Working-day generation.
-- Holiday management.
-- Automatic attendance percentage calculations.
-- Configurable penalty settings.
-- Dark and light themes.
-- Automatic data persistence using browser Local Storage.
-- Offline-friendly functionality.
-
-**Technology Stack**
-
-- HTML
-- CSS
-- JavaScript
-- Local Storage
-- Vercel
-
-**Technical Contributions**
-
-- Built the complete application.
-- Implemented the eight-semester tracking system.
-- Developed calendar interactions and attendance calculations.
-- Added holiday management and penalty configurations.
-- Implemented automatic browser storage.
-- Created an offline-friendly experience without requiring user accounts.
-
 ---
 
 ### 4. BINDU ELEVATORS — Business Website
@@ -188,10 +111,7 @@ It provides an interactive calendar for working days, holidays, and attendance s
 
 <p align="left">
   <a href="https://binduelevators.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
-  </a>
-  <a href="https://github.com/sethu369/binduelevators">
-    <img src="https://img.shields.io/badge/⌘_View_GitHub_Repo-PRIVATE-181717?style=for-the-badge&logo=github&logoColor=white" alt="View GitHub Repository"/>
+    <img src="https://img.shields.io/badge/VISIT_WEBSITE-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/>
   </a>
 </p>
 
@@ -202,37 +122,6 @@ It provides an interactive calendar for working days, holidays, and attendance s
 
 
 BINDU ELEVATORS is a professional website created for an elevator services company. It presents the company, its services, and business information through a clean and accessible web interface.
-
-**Key Features**
-
-- Professional company website.
-- Clear presentation of business information.
-- Service-focused content structure.
-- Responsive interface.
-- Interactive web elements.
-
-**Technology Stack**
-
-- HTML
-- CSS
-- JavaScript
-- Vercel
-
-**Technical Contributions**
-
-- Designed and developed the website structure.
-- Built the responsive interface and styling.
-- Implemented interactive elements.
-- Focused on usability and professional presentation.
-
----
-
-
-## 💼 Experience
-
-Currently focused on independent projects, practical development, and building hands-on experience.
-
-My projects reflect my approach to learning: identify a problem, explore possible solutions, build something functional, and improve it.
 
 ---
 ## 📊 GitHub Statistics
