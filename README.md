@@ -157,3 +157,28 @@ I'm interested in thoughtful ideas, unusual projects, and conversations that beg
   <img src="https://komarev.com/ghpvc/?username=sethu369&style=flat-square&color=blue" alt="Profile Views"/>
 </p>
 
+
+<div>
+
+## 🧰 Technologies & Tools I Work With
+
+<table style="border-collapse:collapse;border:none;" align="center">
+  <tr style="border:none;">
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=python" width="60"/><br/><sub>Python</sub></td>
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=java" width="60"/><br/><sub>Java</sub></td>
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=js" width="60"/><br/><sub>JavaScript</sub></td>
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=html" width="60"/><br/><sub>HTML5</sub></td>
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=css" width="60"/><br/><sub>CSS3</sub></td>
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=supabase" width="60"/><br/><sub>Supabase</sub></td>
+  </tr>
+  <tr style="border:none;">
+    <td style="border:none;" align="center"><img src="https://cdn.simpleicons.org/actix/FFFFFF" width="60"/><br/><sub>Local Storage</sub></td>
+    <td style="border:none;" align="center"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="60"/><br/><sub>Google Sheets</sub></td>
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=git" width="60"/><br/><sub>Git</sub></td>
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=github" width="60"/><br/><sub>GitHub</sub></td>
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=vercel" width="60"/><br/><sub>Vercel</sub></td>
+    <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=vscode" width="60"/><br/><sub>VS Code</sub></td>
+  </tr>
+</table>
+
+</div>
