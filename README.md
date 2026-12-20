@@ -15,7 +15,7 @@ I care about making things simple, useful, accessible, and good enough that some
 ## 🧰 Technologies & Tools I Work With
 
 <table style="border-collapse:collapse;border:none;background:transparent;" align="center">
-  <tr style="border:none; background-color:#0d1117;">
+  <tr style="border:none;background:transparent;">
     <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=python" width="60"/><br/><sub>Python</sub></td>
     <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=java" width="60"/><br/><sub>Java</sub></td>
     <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=js" width="60"/><br/><sub>JavaScript</sub></td>
@@ -23,7 +23,7 @@ I care about making things simple, useful, accessible, and good enough that some
     <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=css" width="60"/><br/><sub>CSS3</sub></td>
     <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=supabase" width="60"/><br/><sub>Supabase</sub></td>
   </tr>
-  <tr style="border:none; background-color:#0d1117;">
+  <tr style="border:none;background:transparent;">
     <td style="border:none;" align="center"><img src="https://cdn.simpleicons.org/actix/FFFFFF" width="60"/><br/><sub>Local Storage</sub></td>
     <td style="border:none;" align="center"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="60"/><br/><sub>Google Sheets</sub></td>
     <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=git" width="60"/><br/><sub>Git</sub></td>
