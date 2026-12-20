@@ -151,8 +151,3 @@ I'm interested in thoughtful ideas, unusual projects, and conversations that beg
   <b>Thanks for visiting my profile!</b><br/>
   <i>"Hasta la vista, viewer,"</i>
 </p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sethu369&style=flat-square&color=blue" alt="Profile Views"/>
-</p>
-
-
