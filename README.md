@@ -23,7 +23,7 @@ I care about making things simple, useful, accessible, and good enough that some
     <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=css" width="60"/><br/><sub>CSS3</sub></td>
     <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=supabase" width="60"/><br/><sub>Supabase</sub></td>
   </tr>
-  <tr style="border:none;background:transparent;">
+  <tr style="border:none; background-color:#0d1117;">
     <td style="border:none;" align="center"><img src="https://cdn.simpleicons.org/actix/FFFFFF" width="60"/><br/><sub>Local Storage</sub></td>
     <td style="border:none;" align="center"><img src="https://cdn.simpleicons.org/googlesheets/34A853" width="60"/><br/><sub>Google Sheets</sub></td>
     <td style="border:none;" align="center"><img src="https://skillicons.dev/icons?i=git" width="60"/><br/><sub>Git</sub></td>
